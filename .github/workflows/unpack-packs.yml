@@ -1,0 +1,35 @@
+
+name: Unpack Minecraft Packs
+
+on:
+  workflow_dispatch:
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Unpack texture pack
+        run: |
+          mkdir -p output/texturepack
+          unzip -q "Chaos_Anarchia_Eventowki_TEXTUREPACK_NAPRAWIONY_1.21.11 (1).zip" -d output/texturepack
+
+      - name: Unpack datapack
+        run: |
+          mkdir -p output/datapack
+          unzip -q "Chaos_Eventowki_Datapack_1.21.11_NAPRAWIONY_FINAL (1).zip" -d output/datapack
+
+      - name: Create file lists
+        run: |
+          find output/texturepack -type f | sort > output/texturepack-files.txt
+          find output/datapack -type f | sort > output/datapack-files.txt
+
+      - name: Upload unpacked files
+        uses: actions/upload-artifact@v4
+        with:
+          name: unpacked-minecraft-packs
+          path: output/
+          retention-days: 7
