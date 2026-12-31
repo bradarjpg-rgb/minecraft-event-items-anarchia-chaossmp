@@ -1,35 +1,37 @@
-
-name: Unpack Minecraft Packs
+name: Publish Unpacked Minecraft Packs
 
 on:
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   unpack:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Checkout main
         uses: actions/checkout@v4
-
-      - name: Unpack texture pack
-        run: |
-          mkdir -p output/texturepack
-          unzip -q "Chaos_Anarchia_Eventowki_TEXTUREPACK_NAPRAWIONY_1.21.11 (1).zip" -d output/texturepack
-
-      - name: Unpack datapack
-        run: |
-          mkdir -p output/datapack
-          unzip -q "Chaos_Eventowki_Datapack_1.21.11_NAPRAWIONY_FINAL (1).zip" -d output/datapack
-
-      - name: Create file lists
-        run: |
-          find output/texturepack -type f | sort > output/texturepack-files.txt
-          find output/datapack -type f | sort > output/datapack-files.txt
-
-      - name: Upload unpacked files
-        uses: actions/upload-artifact@v4
         with:
-          name: unpacked-minecraft-packs
-          path: output/
-          retention-days: 7
+          ref: main
+          persist-credentials: true
+
+      - name: Extract uploaded archive
+        run: |
+          mkdir -p /tmp/unpacked-minecraft-packs
+          unzip -q "unpacked-minecraft-packs.zip" -d /tmp/unpacked-minecraft-packs
+
+      - name: Publish extracted files to separate branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout -B unpacked-packs
+          rm -rf unpacked-minecraft-packs
+          mkdir -p unpacked-minecraft-packs
+          cp -a /tmp/unpacked-minecraft-packs/. unpacked-minecraft-packs/
+
+          git add unpacked-minecraft-packs
+          git commit -m "Publish unpacked Minecraft packs" || echo "No changes to commit"
+          git push origin unpacked-packs --force
