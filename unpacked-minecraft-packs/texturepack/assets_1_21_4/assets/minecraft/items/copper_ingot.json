@@ -1,0 +1,69 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "item/copper_ingot"
+    },
+    "entries": [
+      {
+        "threshold": 3,
+        "model": {
+          "type": "model",
+          "model": "item/copper_ingot/3"
+        }
+      },
+      {
+        "threshold": 7,
+        "model": {
+          "type": "model",
+          "model": "item/copper_ingot/7"
+        }
+      },
+      {
+        "threshold": 11,
+        "model": {
+          "type": "model",
+          "model": "item/copper_ingot/11"
+        }
+      },
+      {
+        "threshold": 20300,
+        "model": {
+          "type": "model",
+          "model": "item/copper_ingot/20300"
+        }
+      },
+      {
+        "threshold": 20301,
+        "model": {
+          "type": "model",
+          "model": "item/copper_ingot/20301"
+        }
+      },
+      {
+        "threshold": 20302,
+        "model": {
+          "type": "model",
+          "model": "item/copper_ingot/20302"
+        }
+      },
+      {
+        "threshold": 20303,
+        "model": {
+          "type": "model",
+          "model": "item/copper_ingot/20303"
+        }
+      },
+      {
+        "threshold": 20304,
+        "model": {
+          "type": "model",
+          "model": "item/copper_ingot/20304"
+        }
+      }
+    ]
+  }
+}

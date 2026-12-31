@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/beacon",
+  "overrides": [
+    {
+      "predicate": { "custom_model_data": 888 },
+      "model": "item/beacon/888"
+    },
+    {
+      "predicate": { "custom_model_data": 889 },
+      "model": "minecraft:block/beacon"
+    }
+  ]
+}

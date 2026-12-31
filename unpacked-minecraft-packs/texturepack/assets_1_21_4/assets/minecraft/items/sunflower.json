@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "item/sunflower"
+    },
+    "entries": [
+      {
+        "threshold": 5,
+        "model": {
+          "type": "model",
+          "model": "item/sunflower/5"
+        }
+      },
+      {
+        "threshold": 6,
+        "model": {
+          "type": "model",
+          "model": "item/sunflower/base"
+        }
+      },
+      {
+        "threshold": 811,
+        "model": {
+          "type": "model",
+          "model": "item/sunflower/811"
+        }
+      },
+      {
+        "threshold": 812,
+        "model": {
+          "type": "model",
+          "model": "item/sunflower/base"
+        }
+      }
+    ]
+  }
+}

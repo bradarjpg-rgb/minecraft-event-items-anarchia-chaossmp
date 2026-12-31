@@ -1,0 +1,14 @@
+{
+    "parent": "minecraft:block/light_gray_terracotta",
+    "textures": {
+        "layer0": "minecraft:block/light_gray_terracotta"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 20262
+            },
+            "model": "item/light_gray_terracotta/20262"
+        }
+    ]
+}

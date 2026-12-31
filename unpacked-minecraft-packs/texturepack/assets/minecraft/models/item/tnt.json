@@ -1,0 +1,17 @@
+{
+  "parent": "minecraft:block/tnt",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "item/tnt/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 95001
+      },
+      "model": "item/tnt/95001"
+    }
+  ]
+}

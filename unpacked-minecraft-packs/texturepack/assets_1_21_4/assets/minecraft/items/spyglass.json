@@ -1,0 +1,83 @@
+{
+    "model": {
+        "type": "select",
+        "property": "display_context",
+        "cases": [
+            {
+                "when": "gui",
+                "model": {
+                    "type": "range_dispatch",
+                    "property": "custom_model_data",
+                    "index": 0,
+                    "fallback": {
+                        "type": "model",
+                        "model": "item/spyglass"
+                    },
+                    "entries": [
+                        {
+                            "threshold": 1,
+                            "model": {
+                                "type": "model",
+                                "model": "item/spyglass/2"
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "fallback": {
+            "type": "condition",
+            "property": "using_item",
+            "on_true": {
+                "type": "range_dispatch",
+                "property": "custom_model_data",
+                "index": 0,
+                "fallback": {
+                    "type": "model",
+                    "model": "item/spyglass_in_hand"
+                },
+                "entries": [
+                    {
+                        "threshold": 1,
+                        "model": {
+                            "type": "model",
+                            "model": "item/spyglass/1"
+                        }
+                    },
+                    {
+                        "threshold": 2,
+                        "model": {
+                            "type": "model",
+                            "model": "item/spyglass/2"
+                        }
+                    }
+                ]
+            },
+            "on_false": {
+                "type": "range_dispatch",
+                "property": "custom_model_data",
+                "index": 0,
+                "fallback": {
+                    "type": "model",
+                    "model": "item/spyglass_in_hand"
+                },
+                "entries": [
+                    {
+                        "threshold": 1,
+                        "model": {
+                            "type": "model",
+                            "model": "item/spyglass/1"
+                        }
+                    },
+                    {
+                        "threshold": 2,
+                        "model": {
+                            "type": "model",
+                            "model": "item/spyglass/2"
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "item/black_dye"
+	},
+	"overrides": [
+		{
+			"predicate": { "custom_model_data": 56431 },
+			"model": "item/black_dye/56431"
+		}
+	]
+}

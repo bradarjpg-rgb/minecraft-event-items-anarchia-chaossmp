@@ -1,0 +1,20 @@
+{
+    "parent": "minecraft:block/yellow_glazed_terracotta",
+    "textures": {
+        "layer0": "minecraft:block/yellow_glazed_terracotta"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 1
+            },
+            "model": "item/chest/lootbox3"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 2137
+            },
+            "model": "item/yellow_glazed_terracotta/2137"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "model": {
+        "type": "condition",
+        "property": "using_item",
+        "on_true": {
+            "type": "special",
+            "model": {
+                "type": "shield"
+            },
+            "base": "item/shield_blocking"
+        },
+        "on_false": {
+            "type": "special",
+            "model": {
+                "type": "shield"
+            },
+            "base": "item/shield"
+        },
+        "transformation": {
+            "left_rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "right_rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scale": [
+                1.0,
+                -1.0,
+                -1.0
+            ],
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        }
+    }
+}

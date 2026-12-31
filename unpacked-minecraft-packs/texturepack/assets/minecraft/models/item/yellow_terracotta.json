@@ -1,0 +1,14 @@
+{
+    "parent": "minecraft:block/yellow_terracotta",
+    "textures": {
+        "layer0": "minecraft:block/yellow_terracotta"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 20263
+            },
+            "model": "item/yellow_terracotta/20263"
+        }
+    ]
+}

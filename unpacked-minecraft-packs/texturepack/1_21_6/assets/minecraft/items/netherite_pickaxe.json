@@ -1,0 +1,34 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "⛏ KILOF GRINCHA ⛏",
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/eventowki/kilof_grincha"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/netherite_pickaxe"
+      }
+    },
+    "entries": [
+      {
+        "threshold": 30014,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/eventowki/kilof_grincha"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "supported_formats": {
+      "min_inclusive": 12,
+      "max_inclusive": 32767
+    },
+    "min_format": 12,
+    "max_format": 32767,
+    "description": "§6Chaos + Anarchia §7| §fEventówki 1.21.11"
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "1_20_2",
+        "formats": {
+          "min_inclusive": 18,
+          "max_inclusive": 35
+        },
+        "min_format": 18,
+        "max_format": 35
+      },
+      {
+        "directory": "assets_1_21_4",
+        "formats": {
+          "min_inclusive": 46,
+          "max_inclusive": 9999
+        },
+        "min_format": 46,
+        "max_format": 9999
+      },
+      {
+        "min_format": 36,
+        "max_format": 32767,
+        "formats": {
+          "min_inclusive": 36,
+          "max_inclusive": 32767
+        },
+        "directory": "1_21_2"
+      },
+      {
+        "min_format": 55,
+        "max_format": 32767,
+        "formats": {
+          "min_inclusive": 55,
+          "max_inclusive": 32767
+        },
+        "directory": "1_21_5"
+      },
+      {
+        "min_format": 63,
+        "max_format": 32767,
+        "formats": {
+          "min_inclusive": 63,
+          "max_inclusive": 32767
+        },
+        "directory": "1_21_6"
+      },
+      {
+        "min_format": 76,
+        "max_format": 32767,
+        "formats": {
+          "min_inclusive": 76,
+          "max_inclusive": 32767
+        },
+        "directory": "26_1"
+      },
+      {
+        "min_format": 97,
+        "max_format": 32767,
+        "formats": {
+          "min_inclusive": 97,
+          "max_inclusive": 32767
+        },
+        "directory": "26_3"
+      }
+    ]
+  }
+}

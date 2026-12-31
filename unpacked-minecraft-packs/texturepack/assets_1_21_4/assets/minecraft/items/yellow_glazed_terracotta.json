@@ -1,0 +1,27 @@
+{
+    "model": {
+        "type": "range_dispatch",
+        "property": "custom_model_data",
+        "index": 0,
+        "fallback": {
+            "type": "model",
+            "model": "item/yellow_glazed_terracotta"
+        },
+        "entries": [
+            {
+                "threshold": 1,
+                "model": {
+                    "type": "model",
+                    "model": "item/chest/lootbox3"
+                }
+            },
+            {
+                "threshold": 2137,
+                "model": {
+                    "type": "model",
+                    "model": "item/yellow_glazed_terracotta/2137"
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,34 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "MŁOT TYTANA",
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/eventowki/mlot_tytana"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/mace"
+      }
+    },
+    "entries": [
+      {
+        "threshold": 30010,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/eventowki/mlot_tytana"
+        }
+      }
+    ]
+  }
+}

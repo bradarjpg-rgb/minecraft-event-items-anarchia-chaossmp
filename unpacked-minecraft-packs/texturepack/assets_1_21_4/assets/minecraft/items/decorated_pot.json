@@ -1,0 +1,23 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:special",
+      "base": "minecraft:item/decorated_pot",
+      "model": {
+        "type": "minecraft:decorated_pot"
+      }
+    },
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "model",
+          "model": "item/decorated_pot/1"
+        }
+      }
+    ]
+  }
+}

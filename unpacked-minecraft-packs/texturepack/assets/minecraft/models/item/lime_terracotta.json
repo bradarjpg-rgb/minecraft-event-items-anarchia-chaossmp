@@ -1,0 +1,11 @@
+{
+    "parent": "minecraft:block/lime_terracotta",
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 20281
+            },
+            "model": "item/lime_terracotta/20281"
+        }
+    ]
+}

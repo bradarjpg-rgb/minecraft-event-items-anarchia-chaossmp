@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "KOSA DUSZ",
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/eventowki/kosa_dusz"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "range_dispatch",
+        "property": "custom_model_data",
+        "index": 0,
+        "fallback": {
+          "type": "model",
+          "model": "item/netherite_hoe"
+        },
+        "entries": [
+          {
+            "threshold": 1,
+            "model": {
+              "type": "model",
+              "model": "item/netherite_hoe/1"
+            }
+          }
+        ]
+      }
+    },
+    "entries": [
+      {
+        "threshold": 30013,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/eventowki/kosa_dusz"
+        }
+      }
+    ]
+  }
+}

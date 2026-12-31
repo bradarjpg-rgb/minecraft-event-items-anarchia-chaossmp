@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:block/sunflower_front"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "item/sunflower/5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "item/sunflower/base"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 811
+      },
+      "model": "item/sunflower/811"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 812
+      },
+      "model": "item/sunflower/base"
+    }
+  ]
+}

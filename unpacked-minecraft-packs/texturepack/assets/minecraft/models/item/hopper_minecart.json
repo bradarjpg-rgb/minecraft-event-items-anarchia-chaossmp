@@ -1,0 +1,14 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "item/hopper_minecart"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 20260604
+            },
+            "model": "item/hopper_minecart/20260604"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "minecraft:block/end_rod"
+    },
+    "entries": [
+      {
+        "threshold": 890,
+        "model": {
+          "type": "model",
+          "model": "item/beacon/888"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "item/leather"
+    },
+    "entries": [
+      {
+        "threshold": 20310,
+        "model": {
+          "type": "model",
+          "model": "item/leather/20310"
+        }
+      },
+      {
+        "threshold": 20311,
+        "model": {
+          "type": "model",
+          "model": "item/leather/20311"
+        }
+      },
+      {
+        "threshold": 20312,
+        "model": {
+          "type": "model",
+          "model": "item/leather/20312"
+        }
+      },
+      {
+        "threshold": 20313,
+        "model": {
+          "type": "model",
+          "model": "item/leather/20313"
+        }
+      },
+      {
+        "threshold": 20314,
+        "model": {
+          "type": "model",
+          "model": "item/leather/20314"
+        }
+      }
+    ]
+  }
+}

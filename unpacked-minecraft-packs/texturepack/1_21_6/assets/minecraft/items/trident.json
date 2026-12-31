@@ -1,0 +1,69 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "LODOWY TRÓJZĄB",
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/eventowki/lodowy_trojzab"
+          }
+        },
+        {
+          "when": "🔱 TRÓJZĄB KRESU 🔱",
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/eventowki/trojzab_kresu"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "range_dispatch",
+        "property": "custom_model_data",
+        "index": 0,
+        "fallback": {
+          "type": "model",
+          "model": "item/trident"
+        },
+        "entries": [
+          {
+            "threshold": 1,
+            "model": {
+              "type": "model",
+              "model": "item/tridencik/1"
+            }
+          },
+          {
+            "threshold": 2,
+            "model": {
+              "type": "model",
+              "model": "item/tridencik/fix2"
+            }
+          }
+        ]
+      }
+    },
+    "entries": [
+      {
+        "threshold": 30016,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/eventowki/trojzab_kresu"
+        }
+      },
+      {
+        "threshold": 30017,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/eventowki/lodowy_trojzab"
+        }
+      }
+    ]
+  }
+}

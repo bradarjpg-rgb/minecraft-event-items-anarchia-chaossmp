@@ -1,0 +1,11 @@
+{
+    "parent": "block/heavy_core",
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 20260601
+            },
+            "model": "item/heavy_core/20260601"
+        }
+    ]
+}

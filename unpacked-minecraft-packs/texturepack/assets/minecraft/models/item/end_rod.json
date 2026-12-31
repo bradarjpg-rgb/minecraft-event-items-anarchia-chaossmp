@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/end_rod",
+  "overrides": [
+    {
+      "predicate": { "custom_model_data": 890 },
+      "model": "item/beacon/888"
+    }
+  ]
+}

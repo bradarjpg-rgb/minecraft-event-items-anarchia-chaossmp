@@ -1,0 +1,57 @@
+{
+ "model": {
+  "type": "range_dispatch",
+  "property": "custom_model_data",
+  "index": 0,
+  "fallback": {
+   "type": "condition",
+   "property": "fishing_rod/cast",
+   "on_true": {
+    "type": "model",
+    "model": "item/fishing_rod_cast"
+   },
+   "on_false": {
+    "type": "model",
+    "model": "item/fishing_rod"
+   }
+  },
+  "entries": [
+   {
+    "threshold": 0,
+    "model": {
+     "type": "condition",
+     "property": "fishing_rod/cast",
+     "on_true": {
+      "type": "model",
+      "model": "item/fishing_rod_cast"
+     },
+     "on_false": {
+      "type": "model",
+      "model": "item/fishing_rod"
+     }
+    }
+   },
+   {
+    "threshold": 1,
+    "model": {
+     "type": "model",
+     "model": "item/fishing_rod/1"
+    }
+   },
+   {
+    "threshold": 2,
+    "model": {
+     "type": "model",
+     "model": "item/fishing_rod/2"
+    }
+   },
+   {
+    "threshold": 20266,
+    "model": {
+     "type": "model",
+     "model": "item/fishing_rod/20266"
+    }
+   }
+  ]
+ }
+}

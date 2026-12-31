@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "item/gold_ingot"
+    },
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "model",
+          "model": "item/gold_ingot/1"
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "model",
+          "model": "item/gold_ingot/2"
+        }
+      },
+      {
+        "threshold": 9,
+        "model": {
+          "type": "model",
+          "model": "item/gold_ingot/9"
+        }
+      },
+      {
+        "threshold": 13,
+        "model": {
+          "type": "model",
+          "model": "item/gold_ingot/13"
+        }
+      },
+      {
+        "threshold": 95002,
+        "model": {
+          "type": "model",
+          "model": "item/gold_ingot/95002"
+        }
+      }
+    ]
+  }
+}

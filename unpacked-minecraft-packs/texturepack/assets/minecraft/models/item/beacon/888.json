@@ -1,0 +1,82 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "item/custom/items/healing_beacon",
+		"particle": "item/custom/items/healing_beacon"
+	},
+	"elements": [
+		{
+			"name": "Glass shell",
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 4, 4], "texture": "#0"},
+				"east": {"uv": [0, 0, 4, 4], "texture": "#0"},
+				"south": {"uv": [0, 0, 4, 4], "texture": "#0"},
+				"west": {"uv": [0, 0, 4, 4], "texture": "#0"},
+				"up": {"uv": [4, 8, 0, 4], "texture": "#0"},
+				"down": {"uv": [8, 0, 4, 4], "texture": "#0"}
+			}
+		},
+		{
+			"name": "Obsidian base",
+			"from": [2, 0.1, 2],
+			"to": [14, 3, 14],
+			"faces": {
+				"north": {"uv": [6.75, 7, 9.75, 7.75], "texture": "#0"},
+				"east": {"uv": [6.75, 7, 9.75, 7.75], "texture": "#0"},
+				"south": {"uv": [6.75, 7, 9.75, 7.75], "texture": "#0"},
+				"west": {"uv": [6.75, 7, 9.75, 7.75], "texture": "#0"},
+				"up": {"uv": [7, 7, 4, 4], "texture": "#0"},
+				"down": {"uv": [7, 4, 4, 7], "texture": "#0"}
+			}
+		},
+		{
+			"name": "Inner beacon texture",
+			"from": [2.5, 3, 2.5],
+			"to": [13.5, 14, 13.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-0.5, 0, -0.5]},
+			"faces": {
+				"north": {"uv": [4, 7, 6.75, 9.75], "texture": "#0"},
+				"east": {"uv": [4, 7, 6.75, 9.75], "texture": "#0"},
+				"south": {"uv": [4, 7, 6.75, 9.75], "texture": "#0"},
+				"west": {"uv": [4, 7, 6.75, 9.75], "texture": "#0"},
+				"up": {"uv": [9.75, 6.75, 7, 4], "texture": "#0"},
+				"down": {"uv": [9.75, 4, 7, 6.75], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"thirdperson_lefthand": {
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_righthand": {
+			"rotation": [4, 0, 0],
+			"translation": [0.25, 2.75, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_lefthand": {
+			"rotation": [4, 0, 0],
+			"translation": [0.25, 2.75, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"translation": [0, 2.5, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"gui": {
+			"rotation": [24, 36, -1],
+			"translation": [0, -0.25, 0],
+			"scale": [0.57, 0.57, 0.57]
+		},
+		"on_shelf": {
+			"scale": [0.7, 0.7, 0.7]
+		}
+	}
+}

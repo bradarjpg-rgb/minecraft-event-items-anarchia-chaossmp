@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/filled_map"
+    },
+    "entries": [
+      {
+        "threshold": 95003,
+        "model": {
+          "type": "model",
+          "model": "item/filled_map/95003"
+        }
+      }
+    ]
+  }
+}

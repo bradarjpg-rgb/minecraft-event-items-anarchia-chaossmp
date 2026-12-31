@@ -1,0 +1,451 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "entries": [
+      {
+        "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:custom/entities/player/head",
+          "model": {
+            "type": "minecraft:player_head"
+          },
+          "transformation": {
+            "left_rotation": [
+              1.0,
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.5,
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "threshold": 1
+      },
+      {
+        "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:custom/entities/player/right_arm",
+          "model": {
+            "type": "minecraft:player_head"
+          },
+          "transformation": {
+            "left_rotation": [
+              1.0,
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.5,
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "threshold": 2
+      },
+      {
+        "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:custom/entities/player/left_arm",
+          "model": {
+            "type": "minecraft:player_head"
+          },
+          "transformation": {
+            "left_rotation": [
+              1.0,
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.5,
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "threshold": 3
+      },
+      {
+        "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:custom/entities/player/torso",
+          "model": {
+            "type": "minecraft:player_head"
+          },
+          "transformation": {
+            "left_rotation": [
+              1.0,
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.5,
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "threshold": 4
+      },
+      {
+        "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:custom/entities/player/right_leg",
+          "model": {
+            "type": "minecraft:player_head"
+          },
+          "transformation": {
+            "left_rotation": [
+              1.0,
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.5,
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "threshold": 5
+      },
+      {
+        "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:custom/entities/player/left_leg",
+          "model": {
+            "type": "minecraft:player_head"
+          },
+          "transformation": {
+            "left_rotation": [
+              1.0,
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.5,
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "threshold": 6
+      },
+      {
+        "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:custom/entities/player/slim_right",
+          "model": {
+            "type": "minecraft:player_head"
+          },
+          "transformation": {
+            "left_rotation": [
+              1.0,
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.5,
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "threshold": 7
+      },
+      {
+        "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:custom/entities/player/slim_left",
+          "model": {
+            "type": "minecraft:player_head"
+          },
+          "transformation": {
+            "left_rotation": [
+              1.0,
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.5,
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "threshold": 8
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/11"
+        },
+        "threshold": 11
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/22"
+        },
+        "threshold": 22
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/33"
+        },
+        "threshold": 33
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/44"
+        },
+        "threshold": 44
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/811"
+        },
+        "threshold": 811
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/1000"
+        },
+        "threshold": 1000
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/1001"
+        },
+        "threshold": 1001
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/1002"
+        },
+        "threshold": 1002
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/1003"
+        },
+        "threshold": 1003
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/1004"
+        },
+        "threshold": 1004
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/1005"
+        },
+        "threshold": 1005
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/3000"
+        },
+        "threshold": 3000
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/3001"
+        },
+        "threshold": 3001
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/3002"
+        },
+        "threshold": 3002
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "modelengine:jajo1/copper_egg"
+        },
+        "threshold": 4412
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "modelengine:jajo2/iron_egg"
+        },
+        "threshold": 4413
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "modelengine:jajo3/gold_egg"
+        },
+        "threshold": 4414
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/6967"
+        },
+        "threshold": 6967
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/6968"
+        },
+        "threshold": 6968
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/player_head/6969"
+        },
+        "threshold": 6969
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:special",
+      "base": "minecraft:item/template_skull",
+      "model": {
+        "type": "minecraft:player_head"
+      },
+      "transformation": {
+        "left_rotation": [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.5,
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "property": "minecraft:custom_model_data"
+  }
+}

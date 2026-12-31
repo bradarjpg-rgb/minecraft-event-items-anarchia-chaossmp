@@ -1,0 +1,14 @@
+{
+    "parent": "minecraft:block/terracotta",
+    "textures": {
+        "layer0": "minecraft:block/terracotta"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 20320
+            },
+            "model": "item/custom/school_backpack"
+        }
+    ]
+}

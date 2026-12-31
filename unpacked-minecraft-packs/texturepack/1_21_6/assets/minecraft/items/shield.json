@@ -1,0 +1,54 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "TARCZA SMOCZEGO WŁADCY",
+          "model": {
+            "type": "minecraft:special",
+            "model": {
+              "type": "minecraft:shield"
+            },
+            "base": "minecraft:item/eventowki/tarcza_smoczego_wladcy_shield"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "condition",
+        "property": "using_item",
+        "on_true": {
+          "type": "special",
+          "model": {
+            "type": "shield"
+          },
+          "base": "item/shield_blocking"
+        },
+        "on_false": {
+          "type": "special",
+          "model": {
+            "type": "shield"
+          },
+          "base": "item/shield"
+        }
+      }
+    },
+    "entries": [
+      {
+        "threshold": 30022,
+        "model": {
+          "type": "minecraft:special",
+          "model": {
+            "type": "minecraft:shield"
+          },
+          "base": "minecraft:item/eventowki/tarcza_smoczego_wladcy_shield"
+        }
+      }
+    ]
+  }
+}

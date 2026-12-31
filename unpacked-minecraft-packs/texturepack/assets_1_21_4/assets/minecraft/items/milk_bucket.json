@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "item/milk_bucket"
+    },
+    "entries": [
+      {
+        "threshold": 43634712,
+        "model": {
+          "type": "model",
+          "model": "item/milk_bucket/43634712"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,3070 @@
+{
+ "model": {
+  "entries": [
+   {
+    "model": {
+     "model": "modelengine:pirate_chest_1/group",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 1
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_chest_2/group",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 2
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_chest_2/group/1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 3
+   },
+   {
+    "model": {
+     "model": "modelengine:sea_ghost/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 4
+   },
+   {
+    "model": {
+     "model": "modelengine:sea_ghost/arm1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 5
+   },
+   {
+    "model": {
+     "model": "modelengine:sea_ghost/leg1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 6
+   },
+   {
+    "model": {
+     "model": "modelengine:sea_ghost/leg0",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 7
+   },
+   {
+    "model": {
+     "model": "modelengine:sea_ghost/arm0",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 8
+   },
+   {
+    "model": {
+     "model": "modelengine:sea_ghost/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 9
+   },
+   {
+    "model": {
+     "model": "modelengine:sea_ghost/hat",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 10
+   },
+   {
+    "model": {
+     "model": "modelengine:sea_ghost/mouth",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 11
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_boss/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 12
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_boss/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 13
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_boss/arm1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 14
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_boss/leg1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 15
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_boss/leg0",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 16
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_boss/amr0",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 17
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_boss/sword",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 18
+   },
+   {
+    "model": {
+     "model": "modelengine:ironpirate_baked/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 19
+   },
+   {
+    "model": {
+     "model": "modelengine:ironpirate_baked/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 20
+   },
+   {
+    "model": {
+     "model": "modelengine:ironpirate_baked/leg0",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 21
+   },
+   {
+    "model": {
+     "model": "modelengine:ironpirate_baked/leg1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 22
+   },
+   {
+    "model": {
+     "model": "modelengine:ironpirate_baked/arm1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 23
+   },
+   {
+    "model": {
+     "model": "modelengine:ironpirate_baked/arm0",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 24
+   },
+   {
+    "model": {
+     "model": "modelengine:ironpirate_baked/feather2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 25
+   },
+   {
+    "model": {
+     "model": "modelengine:ironpirate_baked/feather",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 26
+   },
+   {
+    "model": {
+     "model": "modelengine:internal_fire/fire_0",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 27
+   },
+   {
+    "model": {
+     "model": "modelengine:internal_fire/fire_1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 28
+   },
+   {
+    "model": {
+     "model": "modelengine:angler_guardian/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 29
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_vindicator/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 30
+   },
+   {
+    "model": {
+     "model": "modelengine:fisherman_zombie/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 31
+   },
+   {
+    "model": {
+     "model": "modelengine:fisherman_zombie/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 32
+   },
+   {
+    "model": {
+     "model": "modelengine:fisherman_zombie/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 33
+   },
+   {
+    "model": {
+     "model": "modelengine:fisherman_zombie/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 34
+   },
+   {
+    "model": {
+     "model": "modelengine:fisherman_zombie/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 35
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_vindicator/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 36
+   },
+   {
+    "model": {
+     "model": "modelengine:fisherman_zombie/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 37
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_vindicator/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 38
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_vindicator/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 39
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_vindicator/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 40
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_vindicator/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 41
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_captain_pillager/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 42
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_captain_pillager/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 43
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_captain_pillager/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 44
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_captain_pillager/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 45
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_captain_pillager/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 46
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_captain_pillager/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 47
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_evoker/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 48
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_evoker/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 49
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_evoker/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 50
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_evoker/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 51
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_evoker/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 52
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_evoker/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 53
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_pillager/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 54
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_pillager/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 55
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_pillager/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 56
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_pillager/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 57
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_pillager/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 58
+   },
+   {
+    "model": {
+     "model": "modelengine:pirate_pillager/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 59
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_golem/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 60
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_golem/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 61
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_golem/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 62
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_golem/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 63
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_golem/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 64
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_golem/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 65
+   },
+   {
+    "model": {
+     "model": "modelengine:zombie_villager/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 66
+   },
+   {
+    "model": {
+     "model": "modelengine:zombie_villager/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 67
+   },
+   {
+    "model": {
+     "model": "modelengine:zombie_villager/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 68
+   },
+   {
+    "model": {
+     "model": "modelengine:zombie_villager/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 69
+   },
+   {
+    "model": {
+     "model": "modelengine:zombie_villager/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 70
+   },
+   {
+    "model": {
+     "model": "modelengine:zombie_villager/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 71
+   },
+   {
+    "model": {
+     "model": "modelengine:swallowed_drowned/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 72
+   },
+   {
+    "model": {
+     "model": "modelengine:swallowed_drowned/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 73
+   },
+   {
+    "model": {
+     "model": "modelengine:swallowed_drowned/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 74
+   },
+   {
+    "model": {
+     "model": "modelengine:swallowed_drowned/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 75
+   },
+   {
+    "model": {
+     "model": "modelengine:swallowed_drowned/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 76
+   },
+   {
+    "model": {
+     "model": "modelengine:swallowed_drowned/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 77
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin_brute/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 78
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin_brute/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 79
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin_brute/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 80
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin_brute/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 81
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin_brute/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 82
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin_brute/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 83
+   },
+   {
+    "threshold": 84,
+    "model": {
+     "type": "model",
+     "model": "modelengine:diver_wither_skeleton/headwear"
+    }
+   },
+   {
+    "threshold": 85,
+    "model": {
+     "type": "model",
+     "model": "modelengine:diver_wither_skeleton/body"
+    }
+   },
+   {
+    "threshold": 86,
+    "model": {
+     "type": "model",
+     "model": "modelengine:diver_wither_skeleton/left_leg"
+    }
+   },
+   {
+    "threshold": 87,
+    "model": {
+     "type": "model",
+     "model": "modelengine:diver_wither_skeleton/right_arm"
+    }
+   },
+   {
+    "threshold": 88,
+    "model": {
+     "type": "model",
+     "model": "modelengine:diver_wither_skeleton/left_arm"
+    }
+   },
+   {
+    "threshold": 89,
+    "model": {
+     "type": "model",
+     "model": "modelengine:diver_wither_skeleton/head"
+    }
+   },
+   {
+    "threshold": 90,
+    "model": {
+     "type": "model",
+     "model": "modelengine:diver_wither_skeleton/right_leg"
+    }
+   },
+   {
+    "threshold": 91,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/head"
+    }
+   },
+   {
+    "threshold": 92,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/left_arm"
+    }
+   },
+   {
+    "threshold": 93,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/left_leg"
+    }
+   },
+   {
+    "threshold": 94,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/right_leg"
+    }
+   },
+   {
+    "threshold": 95,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/right_arm"
+    }
+   },
+   {
+    "threshold": 96,
+    "model": {
+     "type": "model",
+     "model": "modelengine:robot_squid/body"
+    }
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 97
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 98
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 99
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 100
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 101
+   },
+   {
+    "model": {
+     "model": "modelengine:volcanic_piglin/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 102
+   },
+   {
+    "threshold": 103,
+    "model": {
+     "type": "model",
+     "model": "modelengine:robot_squid/tentacle4"
+    }
+   },
+   {
+    "threshold": 104,
+    "model": {
+     "type": "model",
+     "model": "modelengine:robot_squid/tentacle8"
+    }
+   },
+   {
+    "threshold": 105,
+    "model": {
+     "type": "model",
+     "model": "modelengine:robot_squid/tentacle1"
+    }
+   },
+   {
+    "threshold": 106,
+    "model": {
+     "type": "model",
+     "model": "modelengine:robot_squid/tentacle3"
+    }
+   },
+   {
+    "threshold": 107,
+    "model": {
+     "type": "model",
+     "model": "modelengine:robot_squid/tentacle6"
+    }
+   },
+   {
+    "threshold": 108,
+    "model": {
+     "type": "model",
+     "model": "modelengine:robot_squid/tentacle2"
+    }
+   },
+   {
+    "threshold": 109,
+    "model": {
+     "type": "model",
+     "model": "modelengine:robot_squid/tentacle7"
+    }
+   },
+   {
+    "threshold": 110,
+    "model": {
+     "type": "model",
+     "model": "modelengine:robot_squid/tentacle5"
+    }
+   },
+   {
+    "threshold": 111,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/chest"
+    }
+   },
+   {
+    "threshold": 112,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/backpack"
+    }
+   },
+   {
+    "threshold": 113,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/right_tentacle2"
+    }
+   },
+   {
+    "threshold": 114,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/left_tentacle3"
+    }
+   },
+   {
+    "threshold": 115,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/right_tentacle"
+    }
+   },
+   {
+    "threshold": 116,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/right_tentacle4"
+    }
+   },
+   {
+    "threshold": 117,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/right_tentacle3"
+    }
+   },
+   {
+    "threshold": 118,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/left_tentacle"
+    }
+   },
+   {
+    "threshold": 119,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/left_tentacle4"
+    }
+   },
+   {
+    "threshold": 120,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/left_tentacle2"
+    }
+   },
+   {
+    "threshold": 121,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril14"
+    }
+   },
+   {
+    "threshold": 122,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril8"
+    }
+   },
+   {
+    "threshold": 123,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril17"
+    }
+   },
+   {
+    "threshold": 124,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril23"
+    }
+   },
+   {
+    "threshold": 125,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril20"
+    }
+   },
+   {
+    "threshold": 126,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril5"
+    }
+   },
+   {
+    "threshold": 127,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril11"
+    }
+   },
+   {
+    "threshold": 128,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril2"
+    }
+   },
+   {
+    "threshold": 129,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril15"
+    }
+   },
+   {
+    "threshold": 130,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril9"
+    }
+   },
+   {
+    "threshold": 131,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril18"
+    }
+   },
+   {
+    "threshold": 132,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril24"
+    }
+   },
+   {
+    "threshold": 133,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril21"
+    }
+   },
+   {
+    "threshold": 134,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril6"
+    }
+   },
+   {
+    "threshold": 135,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril12"
+    }
+   },
+   {
+    "threshold": 136,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril3"
+    }
+   },
+   {
+    "threshold": 137,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril16"
+    }
+   },
+   {
+    "threshold": 138,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril10"
+    }
+   },
+   {
+    "threshold": 139,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril19"
+    }
+   },
+   {
+    "threshold": 140,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril25"
+    }
+   },
+   {
+    "threshold": 141,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril22"
+    }
+   },
+   {
+    "threshold": 142,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril7"
+    }
+   },
+   {
+    "threshold": 143,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril13"
+    }
+   },
+   {
+    "threshold": 144,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/tendril4"
+    }
+   },
+   {
+    "threshold": 145,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/claw4"
+    }
+   },
+   {
+    "threshold": 146,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/claw10"
+    }
+   },
+   {
+    "threshold": 147,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/claw5"
+    }
+   },
+   {
+    "threshold": 148,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/claw7"
+    }
+   },
+   {
+    "threshold": 149,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/claw6"
+    }
+   },
+   {
+    "threshold": 150,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/claw2"
+    }
+   },
+   {
+    "threshold": 151,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/claw3"
+    }
+   },
+   {
+    "threshold": 152,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/claw9"
+    }
+   },
+   {
+    "threshold": 153,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group18"
+    }
+   },
+   {
+    "threshold": 154,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group19"
+    }
+   },
+   {
+    "threshold": 155,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group20"
+    }
+   },
+   {
+    "threshold": 156,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group21"
+    }
+   },
+   {
+    "threshold": 157,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group12"
+    }
+   },
+   {
+    "threshold": 158,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group11"
+    }
+   },
+   {
+    "threshold": 159,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group13"
+    }
+   },
+   {
+    "threshold": 160,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group10"
+    }
+   },
+   {
+    "threshold": 161,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group25"
+    }
+   },
+   {
+    "threshold": 162,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/laser"
+    }
+   },
+   {
+    "threshold": 163,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group24"
+    }
+   },
+   {
+    "threshold": 164,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group23"
+    }
+   },
+   {
+    "threshold": 165,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group22"
+    }
+   },
+   {
+    "threshold": 166,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group31"
+    }
+   },
+   {
+    "threshold": 167,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group32"
+    }
+   },
+   {
+    "threshold": 168,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group33"
+    }
+   },
+   {
+    "threshold": 169,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group30"
+    }
+   },
+   {
+    "threshold": 170,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group28"
+    }
+   },
+   {
+    "threshold": 171,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group29"
+    }
+   },
+   {
+    "threshold": 172,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group26"
+    }
+   },
+   {
+    "threshold": 173,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group27"
+    }
+   },
+   {
+    "threshold": 174,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group2"
+    }
+   },
+   {
+    "threshold": 175,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group3"
+    }
+   },
+   {
+    "threshold": 176,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group4"
+    }
+   },
+   {
+    "threshold": 177,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group9"
+    }
+   },
+   {
+    "threshold": 178,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group17"
+    }
+   },
+   {
+    "threshold": 179,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group16"
+    }
+   },
+   {
+    "threshold": 180,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group14"
+    }
+   },
+   {
+    "threshold": 181,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group15"
+    }
+   },
+   {
+    "threshold": 182,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group8"
+    }
+   },
+   {
+    "threshold": 183,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group5"
+    }
+   },
+   {
+    "threshold": 184,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group6"
+    }
+   },
+   {
+    "threshold": 185,
+    "model": {
+     "type": "model",
+     "model": "modelengine:doctor_octopus/group7"
+    }
+   },
+   {
+    "model": {
+     "model": "modelengine:homework/root",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 186
+   },
+   {
+    "model": {
+     "model": "modelengine:homework/part_2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 187
+   },
+   {
+    "model": {
+     "model": "modelengine:homework/page2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 188
+   },
+   {
+    "model": {
+     "model": "modelengine:homework/part_1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 189
+   },
+   {
+    "model": {
+     "model": "modelengine:homework/page",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 190
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/minus",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 191
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 192
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/6",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 193
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/8",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 194
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/divide",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 195
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/plus",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 196
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/7",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 197
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/3",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 198
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/0",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 199
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/9",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 200
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/times",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 201
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 202
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/4",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 203
+   },
+   {
+    "model": {
+     "model": "modelengine:math_attack/5",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 204
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 205
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 206
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 207
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 208
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 209
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 210
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet_2/body",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 211
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet_2/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 212
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet_2/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 213
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet_2/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 214
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet_2/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 215
+   },
+   {
+    "model": {
+     "model": "modelengine:teachers_pet_2/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 216
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 217
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 218
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/chest",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 219
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/hips",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 220
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 221
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 222
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/book_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 223
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 224
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/right_elbow",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 225
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/mouth_open",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 226
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/mouth_close",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 227
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/mouth_frown",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 228
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/left_elbow2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 229
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/left_elbow",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 230
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/right_hand",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 231
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/book",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 232
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/hand_1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 233
+   },
+   {
+    "model": {
+     "model": "modelengine:math_teacher/hand_2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 234
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/hips",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 317
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/right_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 318
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/torso",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 319
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/left_leg",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 320
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/right_knee",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 321
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/back_arm_2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 322
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/middle_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 323
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/chest",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 324
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/left_knee",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 325
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/back_elbow_2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 326
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/middle_elbow",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 327
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/left_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 328
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/head",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 329
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/right_arm",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 330
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/head_3",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 331
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/back_arm_3",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 332
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/head_2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 333
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/back_arm_1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 334
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_8",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 335
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/thumb_4",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 336
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_7",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 337
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_5",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 338
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_6",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 339
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/thumb_3",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 340
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/left_elbow",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 341
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/mouth_2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 342
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/right_elbow",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 343
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/mouth",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 344
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/back_elbow_3",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 345
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/mouth2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 346
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/back_elbow_1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 347
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/left_hand",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 348
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/right_hand",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 349
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/thumb_6",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 350
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_11",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 351
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_12",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 352
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_9",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 353
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/thumb_5",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 354
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_10",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 355
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/thumb_2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 356
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_4",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 357
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_3",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 358
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/thumb_1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 359
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_1",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 360
+   },
+   {
+    "model": {
+     "model": "modelengine:backrooms_boss_1/finger_2",
+     "tints": [
+      {
+       "default": -1,
+       "type": "minecraft:dye"
+      }
+     ],
+     "type": "minecraft:model"
+    },
+    "threshold": 361
+   }
+  ],
+  "fallback": {
+   "model": "minecraft:item/leather_horse_armor",
+   "tints": [
+    {
+     "default": -6265536,
+     "type": "minecraft:dye"
+    }
+   ],
+   "type": "minecraft:model"
+  },
+  "property": "minecraft:custom_model_data",
+  "type": "minecraft:range_dispatch"
+ },
+ "oversized_in_gui": true
+}

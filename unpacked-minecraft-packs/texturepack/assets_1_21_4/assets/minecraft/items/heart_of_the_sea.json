@@ -1,0 +1,55 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "item/heart_of_the_sea"
+    },
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "model",
+          "model": "item/heart_of_the_sea/1"
+        }
+      },
+      {
+        "threshold": 20290,
+        "model": {
+          "type": "model",
+          "model": "item/heart_of_the_sea/20290"
+        }
+      },
+      {
+        "threshold": 20291,
+        "model": {
+          "type": "model",
+          "model": "item/heart_of_the_sea/20291"
+        }
+      },
+      {
+        "threshold": 20292,
+        "model": {
+          "type": "model",
+          "model": "item/heart_of_the_sea/20292"
+        }
+      },
+      {
+        "threshold": 20293,
+        "model": {
+          "type": "model",
+          "model": "item/heart_of_the_sea/20293"
+        }
+      },
+      {
+        "threshold": 20294,
+        "model": {
+          "type": "model",
+          "model": "item/heart_of_the_sea/20294"
+        }
+      }
+    ]
+  }
+}

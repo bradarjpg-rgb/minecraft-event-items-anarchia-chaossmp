@@ -1,0 +1,178 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "ŁUK NATURY",
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/eventowki/luk_natury"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "range_dispatch",
+        "property": "custom_model_data",
+        "index": 0,
+        "fallback": {
+          "type": "condition",
+          "property": "using_item",
+          "on_true": {
+            "type": "range_dispatch",
+            "property": "use_duration",
+            "scale": 0.05,
+            "fallback": {
+              "type": "model",
+              "model": "item/bow_pulling_0"
+            },
+            "entries": [
+              {
+                "threshold": 0.65,
+                "model": {
+                  "type": "model",
+                  "model": "item/bow_pulling_1"
+                }
+              },
+              {
+                "threshold": 0.9,
+                "model": {
+                  "type": "model",
+                  "model": "item/bow_pulling_2"
+                }
+              }
+            ]
+          },
+          "on_false": {
+            "type": "model",
+            "model": "item/bow"
+          }
+        },
+        "entries": [
+          {
+            "threshold": 1,
+            "model": {
+              "type": "condition",
+              "property": "using_item",
+              "on_true": {
+                "type": "range_dispatch",
+                "property": "use_duration",
+                "scale": 0.05,
+                "fallback": {
+                  "type": "model",
+                  "model": "item/bow/1_custom_bow_pulling_0"
+                },
+                "entries": [
+                  {
+                    "threshold": 0.65,
+                    "model": {
+                      "type": "model",
+                      "model": "item/bow/1_custom_bow_pulling_1"
+                    }
+                  },
+                  {
+                    "threshold": 0.9,
+                    "model": {
+                      "type": "model",
+                      "model": "item/bow/1_custom_bow_pulling_2"
+                    }
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "model",
+                "model": "item/bow/1_custom_bow"
+              }
+            }
+          },
+          {
+            "threshold": 5324,
+            "model": {
+              "type": "condition",
+              "property": "using_item",
+              "on_true": {
+                "type": "range_dispatch",
+                "property": "use_duration",
+                "scale": 0.05,
+                "fallback": {
+                  "type": "model",
+                  "model": "item/bow/3_custom_bow_pulling_0"
+                },
+                "entries": [
+                  {
+                    "threshold": 0.65,
+                    "model": {
+                      "type": "model",
+                      "model": "item/bow/3_custom_bow_pulling_1"
+                    }
+                  },
+                  {
+                    "threshold": 0.9,
+                    "model": {
+                      "type": "model",
+                      "model": "item/bow/3_custom_bow_pulling_2"
+                    }
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "model",
+                "model": "item/bow/3_custom_bow"
+              }
+            }
+          },
+          {
+            "threshold": 6000,
+            "model": {
+              "type": "condition",
+              "property": "using_item",
+              "on_true": {
+                "type": "range_dispatch",
+                "property": "use_duration",
+                "scale": 0.05,
+                "fallback": {
+                  "type": "model",
+                  "model": "item/bow/tridencik_pulling_0"
+                },
+                "entries": [
+                  {
+                    "threshold": 0.65,
+                    "model": {
+                      "type": "model",
+                      "model": "item/bow/tridencik_pulling_1"
+                    }
+                  },
+                  {
+                    "threshold": 0.9,
+                    "model": {
+                      "type": "model",
+                      "model": "item/bow/tridencik_pulling_2"
+                    }
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "model",
+                "model": "item/bow/tridencik"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "entries": [
+      {
+        "threshold": 30015,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/eventowki/luk_natury"
+        }
+      }
+    ]
+  }
+}

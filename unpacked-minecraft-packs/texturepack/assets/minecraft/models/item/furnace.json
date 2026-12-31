@@ -1,0 +1,20 @@
+{
+    "parent": "minecraft:block/furnace",
+    "textures": {
+        "layer0": "minecraft:block/furnace"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 0
+            },
+            "model": "item/furnace"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 67
+            },
+            "model": "item/pumpkin/67"
+        }
+    ]
+}

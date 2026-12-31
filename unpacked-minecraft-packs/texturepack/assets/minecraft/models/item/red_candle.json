@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/generated","textures":{"layer0":"item/red_candle"},"overrides":[{"predicate":{"custom_model_data":523},"model":"item/red_candle/523"}]}

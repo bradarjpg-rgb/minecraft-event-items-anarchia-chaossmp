@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/generated","textures":{"layer0":"item/totem_of_undying"},"overrides":[{"predicate":{"custom_model_data":1},"model":"item/totem_of_undying/1"},{"predicate":{"custom_model_data":20260602},"model":"item/totem_of_undying/20260602"}]}

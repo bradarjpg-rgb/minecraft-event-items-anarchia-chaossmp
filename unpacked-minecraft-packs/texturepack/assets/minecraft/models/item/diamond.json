@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/generated","textures":{"layer0":"item/diamond"},"overrides":[{"predicate":{"custom_model_data":1},"model":"item/diamond/1"},{"predicate":{"custom_model_data":10},"model":"item/diamond/10"},{"predicate":{"custom_model_data":14},"model":"item/diamond/14"}]}

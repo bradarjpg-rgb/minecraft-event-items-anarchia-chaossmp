@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "item/golden_sword"
+    },
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "model",
+          "model": "item/golden_sword/1"
+        }
+      },
+      {
+        "threshold": 3001,
+        "model": {
+          "type": "model",
+          "model": "item/golden_sword/3001"
+        }
+      }
+    ]
+  }
+}

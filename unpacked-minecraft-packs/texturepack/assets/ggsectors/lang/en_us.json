@@ -1,0 +1,11 @@
+{
+  "subtitles.ggsectors.kukirin.engine_start": "KuKirin powers on",
+  "subtitles.ggsectors.kukirin.engine_stop": "KuKirin powers off",
+  "subtitles.ggsectors.kukirin.engine_drive": "KuKirin driving",
+  "subtitles.ggsectors.kukirin.engine_high": "KuKirin driving fast",
+  "subtitles.ggsectors.kukirin.acceleration": "KuKirin accelerates",
+  "subtitles.ggsectors.kukirin.deceleration": "KuKirin slows down",
+  "subtitles.ggsectors.kukirin.brake": "KuKirin brakes",
+  "subtitles.ggsectors.kukirin.horn": "KuKirin horn",
+  "subtitles.ggsectors.kukirin.fold_click": "KuKirin latch clicks"
+}

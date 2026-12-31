@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/generated","textures":{"layer0":"item/poisonous_potato"},"overrides":[{"predicate":{"custom_model_data":53},"model":"item/poisonous_potato/53"}]}

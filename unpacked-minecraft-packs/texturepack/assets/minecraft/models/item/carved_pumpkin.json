@@ -1,0 +1,14 @@
+{
+    "parent": "minecraft:block/carved_pumpkin",
+    "textures": {
+        "layer0": "minecraft:block/carved_pumpkin"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 236
+            },
+            "model": "item/pumpkin/236"
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": { "layer0": "item/trident" },
+  "overrides": [
+    {
+      "predicate": { "custom_model_data": 1 },
+      "model": "item/tridencik/1"
+    },
+    {
+      "predicate": { "custom_model_data": 2 },
+      "model": "item/tridencik/fix2"
+    }
+  ]
+}

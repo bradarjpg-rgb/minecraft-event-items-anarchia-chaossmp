@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/tnt"
+    },
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "model",
+          "model": "item/tnt/1"
+        }
+      },
+      {
+        "threshold": 95001,
+        "model": {
+          "type": "model",
+          "model": "item/tnt/95001"
+        }
+      }
+    ]
+  }
+}

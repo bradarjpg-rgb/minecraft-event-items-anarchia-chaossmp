@@ -1,0 +1,16 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/bowl"
+  },
+  "overrides": [
+    {
+      "predicate": { "custom_model_data": 0 },
+      "model": "item/bowl/0"
+    },
+    {
+      "predicate": { "custom_model_data": 43634712 },
+      "model": "item/bowl/43634712"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "custom.crate.santa_reveal": {
+    "sounds": [
+      {
+        "name": "custom/crate/santa_reveal",
+        "stream": true
+      }
+    ]
+  }
+}

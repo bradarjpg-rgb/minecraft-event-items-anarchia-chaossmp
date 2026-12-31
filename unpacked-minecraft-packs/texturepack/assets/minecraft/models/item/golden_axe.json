@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "item/golden_axe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "item/golden_axe/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "item/golden_axe/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 95006
+      },
+      "model": "item/golden_axe/95006"
+    }
+  ]
+}

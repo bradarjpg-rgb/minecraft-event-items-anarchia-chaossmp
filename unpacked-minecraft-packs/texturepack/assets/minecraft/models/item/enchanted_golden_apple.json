@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/generated","textures":{"layer0":"minecraft:item/golden_apple"},"overrides":[{"predicate":{"custom_model_data":5324},"model":"item/enchanted_golden_apple/1"}]}

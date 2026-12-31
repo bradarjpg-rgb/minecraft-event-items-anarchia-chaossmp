@@ -1,0 +1,14 @@
+{
+    "parent": "minecraft:block/jack_o_lantern",
+    "textures": {
+        "layer0": "minecraft:block/jack_o_lantern"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 237
+            },
+            "model": "item/pumpkin/237"
+        }
+    ]
+}

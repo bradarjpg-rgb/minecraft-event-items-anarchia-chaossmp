@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/gold_nugget"
+    },
+    "entries": [
+      {
+        "threshold": 95010,
+        "model": {
+          "type": "model",
+          "model": "item/gold_nugget/95010"
+        }
+      }
+    ]
+  }
+}

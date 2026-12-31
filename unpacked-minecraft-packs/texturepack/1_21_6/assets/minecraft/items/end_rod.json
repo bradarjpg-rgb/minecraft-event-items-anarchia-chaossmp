@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "✦ RÓŻDŻKA ILUZJONISTY ✦",
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/eventowki/rozdzka_iluzjonisty"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "range_dispatch",
+        "property": "custom_model_data",
+        "index": 0,
+        "fallback": {
+          "type": "model",
+          "model": "minecraft:block/end_rod"
+        },
+        "entries": [
+          {
+            "threshold": 890,
+            "model": {
+              "type": "model",
+              "model": "item/beacon/888"
+            }
+          }
+        ]
+      }
+    },
+    "entries": [
+      {
+        "threshold": 30019,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/eventowki/rozdzka_iluzjonisty"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/generated","textures":{"layer0":"item/nautilus_shell"},"overrides":[{"predicate":{"custom_model_data":20260},"model":"item/nautilus_shell/20260"}]}

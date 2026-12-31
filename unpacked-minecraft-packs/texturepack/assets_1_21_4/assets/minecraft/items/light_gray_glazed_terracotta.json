@@ -1,0 +1,44 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "item/light_gray_glazed_terracotta"
+    },
+    "entries": [
+      {
+        "threshold": 2,
+        "model": {
+          "type": "composite",
+          "models": [
+            {
+              "type": "model",
+              "model": "modelengine:pirate_chest_2/group",
+              "tints": [
+                {
+                  "index": 0,
+                  "default": 16777215,
+                  "type": "minecraft:custom_model_data"
+                }
+              ]
+            },
+            {
+              "type": "model",
+              "model": "modelengine:pirate_chest_2/group/1",
+              "tints": [
+                {
+                  "index": 0,
+                  "default": 16777215,
+                  "type": "minecraft:custom_model_data"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "oversized_in_gui": true
+}

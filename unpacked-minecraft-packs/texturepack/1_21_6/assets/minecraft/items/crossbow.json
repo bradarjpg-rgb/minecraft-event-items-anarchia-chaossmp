@@ -1,0 +1,144 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "CRYSTALOWA KUSZA",
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/eventowki/crystalowa_kusza"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "range_dispatch",
+        "property": "custom_model_data",
+        "index": 0,
+        "fallback": {
+          "type": "condition",
+          "property": "using_item",
+          "on_true": {
+            "type": "range_dispatch",
+            "property": "crossbow/pull",
+            "fallback": {
+              "type": "model",
+              "model": "item/crossbow_pulling_0"
+            },
+            "entries": [
+              {
+                "threshold": 0.58,
+                "model": {
+                  "type": "model",
+                  "model": "item/crossbow_pulling_1"
+                }
+              },
+              {
+                "threshold": 1.0,
+                "model": {
+                  "type": "model",
+                  "model": "item/crossbow_pulling_2"
+                }
+              }
+            ]
+          },
+          "on_false": {
+            "type": "select",
+            "property": "charge_type",
+            "cases": [
+              {
+                "when": "arrow",
+                "model": {
+                  "type": "model",
+                  "model": "item/crossbow_arrow"
+                }
+              },
+              {
+                "when": "rocket",
+                "model": {
+                  "type": "model",
+                  "model": "item/crossbow_firework"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "model",
+              "model": "item/crossbow"
+            }
+          }
+        },
+        "entries": [
+          {
+            "threshold": 1,
+            "model": {
+              "type": "condition",
+              "property": "using_item",
+              "on_true": {
+                "type": "range_dispatch",
+                "property": "crossbow/pull",
+                "fallback": {
+                  "type": "model",
+                  "model": "item/crossbow/crossbow_pulling_0"
+                },
+                "entries": [
+                  {
+                    "threshold": 0.58,
+                    "model": {
+                      "type": "model",
+                      "model": "item/crossbow/crossbow_pulling_1"
+                    }
+                  },
+                  {
+                    "threshold": 1.0,
+                    "model": {
+                      "type": "model",
+                      "model": "item/crossbow/crossbow_pulling_2"
+                    }
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "select",
+                "property": "charge_type",
+                "cases": [
+                  {
+                    "when": "arrow",
+                    "model": {
+                      "type": "model",
+                      "model": "item/crossbow/crossbow_arrow"
+                    }
+                  },
+                  {
+                    "when": "rocket",
+                    "model": {
+                      "type": "model",
+                      "model": "item/crossbow/crossbow_firework"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "model",
+                  "model": "item/crossbow/crossbow_standby"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "entries": [
+      {
+        "threshold": 30011,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/eventowki/crystalowa_kusza"
+        }
+      }
+    ]
+  }
+}

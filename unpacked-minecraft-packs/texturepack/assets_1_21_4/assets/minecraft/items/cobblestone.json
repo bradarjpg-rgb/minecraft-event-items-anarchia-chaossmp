@@ -1,0 +1,48 @@
+{
+    "model": {
+        "type": "range_dispatch",
+        "property": "custom_model_data",
+        "index": 0,
+        "fallback": {
+            "type": "model",
+            "model": "block/cobblestone"
+        },
+        "entries": [
+            {
+                "threshold": 29,
+                "model": {
+                    "type": "model",
+                    "model": "item/custom/school_rock_1"
+                }
+            },
+            {
+                "threshold": 30,
+                "model": {
+                    "type": "model",
+                    "model": "item/custom/school_rock_2"
+                }
+            },
+            {
+                "threshold": 31,
+                "model": {
+                    "type": "model",
+                    "model": "item/custom/school_rock_3"
+                }
+            },
+            {
+                "threshold": 32,
+                "model": {
+                    "type": "model",
+                    "model": "item/custom/school_rock_4"
+                }
+            },
+            {
+                "threshold": 33,
+                "model": {
+                    "type": "model",
+                    "model": "item/custom/school_rock_5"
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "parent": "minecraft:block/magenta_glazed_terracotta",
+    "textures": {
+        "layer0": "minecraft:block/magenta_glazed_terracotta"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 6769
+            },
+            "model": "item/magenta_glazed_terracotta/6769"
+        }
+    ]
+}

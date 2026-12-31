@@ -1,0 +1,22 @@
+{
+  "parent": "item/generated",
+  "textures": { "layer0": "item/book" },
+  "overrides": [
+    {
+      "predicate": { "custom_model_data": 1 },
+      "model": "item/book/1"
+    },
+    {
+      "predicate": { "custom_model_data": 2 },
+      "model": "item/book/2"
+    },
+    {
+      "predicate": { "custom_model_data": 3 },
+      "model": "item/book/3"
+    },
+    {
+      "predicate": { "custom_model_data": 4 },
+      "model": "item/book/4"
+    }
+  ]
+}

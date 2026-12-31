@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "item/amethyst_shard"
+    },
+    "entries": [
+      {
+        "threshold": 20280,
+        "model": {
+          "type": "model",
+          "model": "item/amethyst_shard/20280"
+        }
+      },
+      {
+        "threshold": 20281,
+        "model": {
+          "type": "model",
+          "model": "item/amethyst_shard/20281"
+        }
+      },
+      {
+        "threshold": 20282,
+        "model": {
+          "type": "model",
+          "model": "item/amethyst_shard/20282"
+        }
+      },
+      {
+        "threshold": 20283,
+        "model": {
+          "type": "model",
+          "model": "item/amethyst_shard/20283"
+        }
+      },
+      {
+        "threshold": 20284,
+        "model": {
+          "type": "model",
+          "model": "item/amethyst_shard/20284"
+        }
+      }
+    ]
+  }
+}
